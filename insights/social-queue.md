@@ -958,3 +958,30 @@ https://zfcpartners.com/insights/peru-hourly-matching-gap.html
 #Peru #EnergyForAI #DataCenters
 
 ---
+
+## 2026-11-30 - The Permit Is the Asset
+
+US developers spent close to $6 billion on data-center land in the first half of 2026, up 79% year over year, per Avison Young data. Almost none of that bought dirt.
+
+It bought "powered land": a site with an interconnection agreement and a PPA already attached, a position Enverus models rising more than twentyfold in value as it moves from raw ground to energized capacity.
+
+Peru's irradiance can compete with any of those US sites. What it lacks is a market for the thing actually being priced.
+
+MINEM's own guidance sets 120 business days for a generation concession. The Yuramayo solar project filed in September 2025 and got its concession in June 2026. Nine months, not six.
+
+58 projects above 12.5 GW, plus a separate solar pipeline over 13 GW, sat without final concessions as of February, per reporting tied to this year's electoral cycle.
+
+That concession, and the COES connection slot behind it, is the Andean version of a US substation deal. Nobody has built a way to buy or sell that position before it exists.
+
+A fund that would pay a premium for a permitted, grid-connected site in Georgia has nowhere to place the same bet here. The file just sits in a queue.
+
+RtB is the point where that changes: concession granted, connection assigned, land controlled. That is a financing decision a lender can underwrite years before anyone energizes a panel. Our own Aurelion project in Moquegua is built toward exactly that milestone, targeted for 2028, not toward generation first.
+
+Genuinely open: does the Andes ever get a secondary market for that position, or does cheap sun keep losing to paperwork nobody can trade.
+
+Full mechanism and the numbers:
+https://zfcpartners.com/insights/peru-powered-land-permits.html
+
+#Peru #EnergyForAI #PowerMarkets
+
+---
