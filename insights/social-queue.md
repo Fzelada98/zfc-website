@@ -961,6 +961,8 @@ https://zfcpartners.com/insights/peru-hourly-matching-gap.html
 
 ## 2026-11-30 - The Permit Is the Asset
 
+<!-- PUBLISHED:make-webhook at 2026-11-30T09:45:06Z -->
+
 US developers spent close to $6 billion on data-center land in the first half of 2026, up 79% year over year, per Avison Young data. Almost none of that bought dirt.
 
 It bought "powered land": a site with an interconnection agreement and a PPA already attached, a position Enverus models rising more than twentyfold in value as it moves from raw ground to energized capacity.
