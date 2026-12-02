@@ -987,3 +987,26 @@ https://zfcpartners.com/insights/peru-powered-land-permits.html
 #Peru #EnergyForAI #PowerMarkets
 
 ---
+
+## 2026-12-02 - Peru's Solar Desert Has a Water Bill Too
+
+Every solar pitch deck for Peru's south coast leads with an irradiance map. None of them show where the cooling water comes from.
+
+Evaporative cooling runs on roughly 2.8 liters of water per kWh of IT load, per a University of Texas at Austin study of data-center water requirements, close to 25 million liters a year for one continuous megawatt. In a desert basin where mining and irrigation already hold every water right on file, that is not a rounding error.
+
+Switch to dry cooling and the water draw falls more than 90%. It comes back as power, through a materially higher PUE, which is a bigger draw on the exact solar-plus-storage contract a developer already sized for nameplate IT load alone.
+
+Southern Peru's water fights don't start from zero either way. Quellaveco's allocation fight in the Tambo valley ran most of a decade before it closed.
+
+Pick the cooling technology before sizing the generation contract, not after. One path buys a water dispute with institutional memory behind it. The other buys a bigger, costlier PPA.
+
+My own view: whichever a developer picks belongs in the term sheet, explicit and priced, not something a lender discovers after the fact.
+
+Genuinely open: does a cooling standard for Andean desert sites emerge the way hourly carbon-matching is hardening into one, or does every project keep negotiating this alone?
+
+Full mechanism and the water-power math:
+https://zfcpartners.com/insights/peru-data-center-cooling-water-gap.html
+
+#Peru #EnergyForAI #DataCenters
+
+---
