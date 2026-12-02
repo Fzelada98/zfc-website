@@ -990,6 +990,8 @@ https://zfcpartners.com/insights/peru-powered-land-permits.html
 
 ## 2026-12-02 - Peru's Solar Desert Has a Water Bill Too
 
+<!-- PUBLISHED:make-webhook at 2026-12-02T09:45:02Z -->
+
 Every solar pitch deck for Peru's south coast leads with an irradiance map. None of them show where the cooling water comes from.
 
 Evaporative cooling runs on roughly 2.8 liters of water per kWh of IT load, per a University of Texas at Austin study of data-center water requirements, close to 25 million liters a year for one continuous megawatt. In a desert basin where mining and irrigation already hold every water right on file, that is not a rounding error.
