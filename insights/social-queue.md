@@ -1015,6 +1015,8 @@ https://zfcpartners.com/insights/peru-data-center-cooling-water-gap.html
 
 ## 2026-12-04 - Peru's AI Strategy Forgot Who Runs the Grid
 
+<!-- PUBLISHED:make-webhook at 2026-12-04T09:45:05Z -->
+
 Peru's new national AI strategy runs on four pillars: talent, ethics and regulation, innovation, and a public data catalogue. Not one of them is power. MINEM isn't named in it. Neither is COES.
 
 That's an odd gap for a government that was otherwise careful drafting this. The likelier read: the people writing AI policy and the people running the interconnection queue never sat down together.
