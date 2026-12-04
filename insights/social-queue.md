@@ -1012,3 +1012,28 @@ https://zfcpartners.com/insights/peru-data-center-cooling-water-gap.html
 #Peru #EnergyForAI #DataCenters
 
 ---
+
+## 2026-12-04 - Peru's AI Strategy Forgot Who Runs the Grid
+
+Peru's new national AI strategy runs on four pillars: talent, ethics and regulation, innovation, and a public data catalogue. Not one of them is power. MINEM isn't named in it. Neither is COES.
+
+That's an odd gap for a government that was otherwise careful drafting this. The likelier read: the people writing AI policy and the people running the interconnection queue never sat down together.
+
+Sovereign AI, in every government's framing this year, is supposed to mean intelligence you don't outsource. That premise collapses the moment the power behind it still runs on someone else's priorities, or on none at all.
+
+A generation concession here can take nine months against a stated guideline of 120 business days. That clock doesn't check whether a ministry has published a strategy about the load it's meant to serve.
+
+I'd call this an opening more than a failure. A government that hasn't wired its AI ambitions into its own grid planning also hasn't picked winners or reserved capacity for anyone yet, which is a more open field than a market where the two are already fused.
+
+Fair challenge: maybe it's just sequencing. Talent rules and ethics frameworks are things a ministry can legislate in a year. Transmission concessions run on a decade-long clock no strategy document changes.
+
+Our own Aurelion project in Moquegua is built around exactly that distinction: Ready-to-Build targeted for 2028, decided by permits and interconnection, not by a strategy revision.
+
+Open question: does Peru's energy ministry get written into the next version of this plan, or does it take a hyperscaler's load letter to put both ministries in the same room.
+
+What the strategy leaves out, in full:
+https://zfcpartners.com/insights/peru-ai-strategy-power-gap.html
+
+#Peru #EnergyForAI #SovereignAI
+
+---
