@@ -1039,3 +1039,28 @@ https://zfcpartners.com/insights/peru-ai-strategy-power-gap.html
 #Peru #EnergyForAI #SovereignAI
 
 ---
+
+## 2026-12-07 - Peru's Data-Center Gap Is Measured Wrong
+
+Brazil's data-center pipeline gets quoted at more than 11 GW. Peru's entire operating base is 30 to 51 MW, depending whose count you use.
+
+Put those two next to each other and the gap looks unbridgeable. It isn't, because the numbers aren't counting the same thing.
+
+11 GW, per DCD, is mostly grid-connection requests, filings that cost almost nothing and bind nobody. Brazil's actual running stock is closer to 700 to 920 MW, per JLL data cited by S&P Global, and Emol.
+
+Chile at least reports the split: roughly 166 to 258 MW operating against a licensed pipeline near 600 MW. Peru doesn't bother, because almost none of its 30 to 51 MW was ever built for a hyperscaler. It's colocation for Lima's own banks and government.
+
+Compare operating load to operating load and Brazil's lead over Peru drops from something like 300x to 15 or 30x. Still large. A different problem to solve.
+
+A lender underwriting generation behind a prospective data-center load should care which number it's underwriting against. A queue filing isn't a load. A credit-backed offtake letter is.
+
+Fair pushback: an inflated pipeline still forces grid operators to plan ahead of certainty, which usually beats planning behind it. True, and still not a measurement of anything built.
+
+We're sizing Aurelion, our Moquegua solar project, against the real number, not the quoted one.
+
+Where the comparison actually breaks, and the math behind it:
+https://zfcpartners.com/insights/peru-datacenter-mw-mismatch.html
+
+#EnergyForAI #Peru #Infrastructure
+
+---
