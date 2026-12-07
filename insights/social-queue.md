@@ -1042,6 +1042,8 @@ https://zfcpartners.com/insights/peru-ai-strategy-power-gap.html
 
 ## 2026-12-07 - Peru's Data-Center Gap Is Measured Wrong
 
+<!-- PUBLISHED:make-webhook at 2026-12-07T09:45:06Z -->
+
 Brazil's data-center pipeline gets quoted at more than 11 GW. Peru's entire operating base is 30 to 51 MW, depending whose count you use.
 
 Put those two next to each other and the gap looks unbridgeable. It isn't, because the numbers aren't counting the same thing.
