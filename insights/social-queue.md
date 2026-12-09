@@ -1069,6 +1069,8 @@ https://zfcpartners.com/insights/peru-datacenter-mw-mismatch.html
 
 ## 2026-12-09 - Brazil's Battery Auction Wasn't a Vote of Confidence
 
+<!-- PUBLISHED:make-webhook at 2026-12-09T09:45:06Z -->
+
 Brazil just ran its first capacity-reserve auction for batteries. 296,807 MW registered. Roughly 3 GW awarded. A 99-to-1 ratio, and most of the coverage read it as proof the market wants storage.
 
 Read it the other way. Brazil's spot market pays for energy, not flexibility. Curtailment hit 20.6% of solar generation in 2026, per ONS, and a battery earns nothing in the hours that matter most, because nothing in that market prices the shift.
