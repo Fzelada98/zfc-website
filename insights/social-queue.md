@@ -1066,3 +1066,23 @@ https://zfcpartners.com/insights/peru-datacenter-mw-mismatch.html
 #EnergyForAI #Peru #Infrastructure
 
 ---
+
+## 2026-12-09 - Brazil's Battery Auction Wasn't a Vote of Confidence
+
+Brazil just ran its first capacity-reserve auction for batteries. 296,807 MW registered. Roughly 3 GW awarded. A 99-to-1 ratio, and most of the coverage read it as proof the market wants storage.
+
+Read it the other way. Brazil's spot market pays for energy, not flexibility. Curtailment hit 20.6% of solar generation in 2026, per ONS, and a battery earns nothing in the hours that matter most, because nothing in that market prices the shift.
+
+LRCAP-BESS was the one mechanism actually paying for the service. Every project anywhere near ready threw itself at that single window. That is what produces a 99x bid-to-award ratio: scarcity of revenue paths, not abundance of demand.
+
+The clearing price: 53.5% below ceiling, fifteen-year contracts, supply starting 2028. For a lender, that discounted number is close to the whole bankable case. Everything else is merchant tail the sponsor is counting on and a bank mostly won't credit.
+
+Fair pushback: fifteen years of any contracted revenue is still financeable for a lean enough sponsor, and plenty of these bids will prove out fine.
+
+What I don't know: does the next round clear closer to ceiling once the cheapest capacity is already gone, or does the queue stay deep enough that sponsors keep discounting against each other because the alternative is still zero.
+
+https://zfcpartners.com/insights/brazil-storage-auction-discount-risk.html
+
+#Brazil #BESS #ProjectFinance
+
+---
