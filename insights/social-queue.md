@@ -1088,3 +1088,24 @@ https://zfcpartners.com/insights/brazil-storage-auction-discount-risk.html
 #Brazil #BESS #ProjectFinance
 
 ---
+
+## 2026-12-11 - Capital Isn't the Scarce Part of This Trade
+
+Alphabet had the balance sheet to keep signing PPAs. In December 2025 it spent $4.75B buying a developer outright instead, Intersect Power.
+
+That tells you what's actually scarce in this trade, and it isn't money. Hyperscalers signed roughly 80% of US renewable PPAs in 2025, per S&P Global. Capital is chasing positions. Not the other way around.
+
+Every memo on "capital-light" data-center power structures is written for a market where capital is the scarce counterparty. Peru isn't that market. The concession and the COES interconnection slot behind it are the scarce input. Capital is already lined up waiting for both.
+
+Development-fee benchmarks being quoted into Peru right now are mostly imported from that US number anyway. They price a developer's labor. They don't price the one asset here that can't be bought in volume: a position that actually cleared the queue.
+
+Flip that position early for a service fee, and whoever buys in after Ready-to-Build captures most of the repricing, having carried none of the permitting risk that got it there.
+
+I think that split runs backwards, and corrects eventually. Fair pushback: smaller developers often need the fee now, and holding longer means carrying regulatory and currency risk nobody can hedge away here.
+
+Full argument and the mechanism behind it:
+https://zfcpartners.com/insights/peru-capital-light-mispricing.html
+
+#EnergyForAI #Peru #ProjectFinance
+
+---
