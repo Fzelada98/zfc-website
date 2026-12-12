@@ -1091,6 +1091,8 @@ https://zfcpartners.com/insights/brazil-storage-auction-discount-risk.html
 
 ## 2026-12-11 - Capital Isn't the Scarce Part of This Trade
 
+<!-- PUBLISHED:make-webhook at 2026-12-12T08:56:37Z -->
+
 Alphabet had the balance sheet to keep signing PPAs. In December 2025 it spent $4.75B buying a developer outright instead, Intersect Power.
 
 That tells you what's actually scarce in this trade, and it isn't money. Hyperscalers signed roughly 80% of US renewable PPAs in 2025, per S&P Global. Capital is chasing positions. Not the other way around.
