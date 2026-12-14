@@ -1111,3 +1111,27 @@ https://zfcpartners.com/insights/peru-capital-light-mispricing.html
 #EnergyForAI #Peru #ProjectFinance
 
 ---
+
+
+## 2026-12-14 - The Cable Chile Signed and Peru Didn't
+
+Chile's state development agency just helped finance a subsea cable to Asia-Pacific. Google is the other partner. Humboldt: roughly 14,810 km, close to 30 Tbps, Valparaíso to Sydney, priced by Desarrollo País at $300M to $550M.
+
+Peru's last new cable, Mistral, was the first one to reach the country since 2001, per Claro and Telxius. Nothing has followed it.
+
+Every AI-siting argument in the Andes so far runs through megawatts: interconnection queues, permits, powered land. All real. All incomplete.
+
+A hyperscaler buys more than a socket. It buys backhaul. Training runs move checkpoints constantly. Inference runs on latency. Chile already has a Google Cloud region in Quilicura wired straight into this new route. Peru has colocation for its own banks, and no hyperscaler region at all.
+
+Fair pushback: bandwidth is the cheapest of the four inputs to fix. A cable moves faster than a transmission line ever will.
+
+Still, nobody here is pricing it into the siting bundle.
+
+Open question I don't have an answer to: does backbone capacity actually bind, or is it just the input capital solves last and fastest once everything else clears?
+
+Full argument:
+https://zfcpartners.com/insights/peru-subsea-cable-gap.html
+
+#EnergyForAI #Peru #DataCenters
+
+---
