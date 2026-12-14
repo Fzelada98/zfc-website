@@ -1115,6 +1115,8 @@ https://zfcpartners.com/insights/peru-capital-light-mispricing.html
 
 ## 2026-12-14 - The Cable Chile Signed and Peru Didn't
 
+<!-- PUBLISHED:make-webhook at 2026-12-14T09:46:18Z -->
+
 Chile's state development agency just helped finance a subsea cable to Asia-Pacific. Google is the other partner. Humboldt: roughly 14,810 km, close to 30 Tbps, Valparaíso to Sydney, priced by Desarrollo País at $300M to $550M.
 
 Peru's last new cable, Mistral, was the first one to reach the country since 2001, per Claro and Telxius. Nothing has followed it.
