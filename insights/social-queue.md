@@ -1140,6 +1140,8 @@ https://zfcpartners.com/insights/peru-subsea-cable-gap.html
 
 ## 2026-12-16 - Chile's Tender Prices Shape. Not Depth.
 
+<!-- PUBLISHED:make-webhook at 2026-12-16T09:45:07Z -->
+
 811 GWh a year. That's what Chile's new night-block tender needs from storage-backed solar, and nothing published so far says whether a four-hour battery and an eight-hour one get treated any differently when they bid for it.
 
 The redesign itself is overdue and welcome. CNE's 2026/01 supply tender, bids closed December 4, finally splits the obligation into day, evening and night blocks instead of one flat annual number. Bilateral PPAs in this market have spent years priced against an irradiance curve with no reference to when the grid actually needed the power. This is the regulator building time back into the contract.
