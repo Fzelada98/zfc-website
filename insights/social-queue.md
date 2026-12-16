@@ -1137,3 +1137,22 @@ https://zfcpartners.com/insights/peru-subsea-cable-gap.html
 #EnergyForAI #Peru #DataCenters
 
 ---
+
+## 2026-12-16 - Chile's Tender Prices Shape. Not Depth.
+
+811 GWh a year. That's what Chile's new night-block tender needs from storage-backed solar, and nothing published so far says whether a four-hour battery and an eight-hour one get treated any differently when they bid for it.
+
+The redesign itself is overdue and welcome. CNE's 2026/01 supply tender, bids closed December 4, finally splits the obligation into day, evening and night blocks instead of one flat annual number. Bilateral PPAs in this market have spent years priced against an irradiance curve with no reference to when the grid actually needed the power. This is the regulator building time back into the contract.
+
+But every bidder for the night block still clears against one price, for fifteen years, no matter what sits behind the bid. A shallow battery is cheaper to build than a deep one. Unless the settlement rules fine a shortfall hard enough to make that cheap bid uncompetitive once you price in performance risk, shallow wins the auction and someone discovers the gap around year eleven, not year one.
+
+Loosening that penalty now might be the right call while storage bidding into Chile is still new for both developers and the regulator. Tighten it too fast and bidders walk from a tender that needs them. I'd still rather see the mechanics published before the January 13 award than after the first missed block.
+
+I don't know yet whether this design actually separates real depth from cheap storage, or just relocates the old curtailment problem four blocks over.
+
+Full mechanism and the tender terms:
+https://zfcpartners.com/insights/chile-block-tender-storage-risk.html
+
+#Chile #BESS #ProjectFinance
+
+---
