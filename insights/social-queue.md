@@ -1158,3 +1158,24 @@ https://zfcpartners.com/insights/chile-block-tender-storage-risk.html
 #Chile #BESS #ProjectFinance
 
 ---
+
+## 2026-12-18 - Most of That GW Pipeline Is an Unpriced Option
+
+CenterPoint Energy's data-center interconnection queue in Houston went from 1 GW to 25 GW in twelve months. Exelon now tells investors only 22% of its own 65 GW pipeline will actually come online.
+
+Same mechanism, both numbers. Filing an interconnection request costs a developer almost nothing. Filing the same load at four utilities costs four times nothing, and locks in four queue positions while the site decision gets made. Nobody penalized the three that go unused, so the queue fills with option value instead of demand.
+
+Texas counted 225 new large-load requests through mid-November 2025, against 152 across all of 2022 to 2024. That's what happens once developers notice nobody is pricing the duplicate. SB 6 is the fix: site control, collateral, disclosure of where else you've filed, before a utility studies the request at all.
+
+I can't find evidence Peru's large-free-client process has faced that pressure yet. That's probably because the hyperscale shopping list hasn't reached Peru in volume, not because the process is built for it.
+
+Arriving late to this gets framed as Peru's disadvantage against Chile, Brazil and Mexico. It can just as easily mean designing the screen before the filings show up, instead of after, the way Texas just had to.
+
+Open question I don't have an answer to: does the duplicate-filing economics even transfer to a market this size, or does nobody bother shopping four queues for a site this small.
+
+Full argument:
+https://zfcpartners.com/insights/peru-data-center-phantom-demand.html
+
+#EnergyForAI #Peru #GridPlanning
+
+---
