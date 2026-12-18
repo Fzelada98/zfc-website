@@ -1161,6 +1161,8 @@ https://zfcpartners.com/insights/chile-block-tender-storage-risk.html
 
 ## 2026-12-18 - Most of That GW Pipeline Is an Unpriced Option
 
+<!-- PUBLISHED:make-webhook at 2026-12-18T09:45:03Z -->
+
 CenterPoint Energy's data-center interconnection queue in Houston went from 1 GW to 25 GW in twelve months. Exelon now tells investors only 22% of its own 65 GW pipeline will actually come online.
 
 Same mechanism, both numbers. Filing an interconnection request costs a developer almost nothing. Filing the same load at four utilities costs four times nothing, and locks in four queue positions while the site decision gets made. Nobody penalized the three that go unused, so the queue fills with option value instead of demand.
