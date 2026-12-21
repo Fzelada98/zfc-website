@@ -1181,3 +1181,24 @@ https://zfcpartners.com/insights/peru-data-center-phantom-demand.html
 #EnergyForAI #Peru #GridPlanning
 
 ---
+
+## 2026-12-21 - Peru's Cheap Clean Certificates Are a Trap for the Wrong Buyer
+
+Peru's renewable energy certificates are trading under $12 per MWh this year. That sounds like decarbonization working. It's mostly legacy hydro output that would have run with or without a buyer, sold into a market where supply outruns demand badly enough that the price keeps falling.
+
+ENGIE alone issued I-RECs against more than 1.8 million MWh of 2025 consumption. Kallpa delivered certificates to more than twenty companies. Healthy-looking numbers, attached almost entirely to plants built long before anyone priced a data center into this grid.
+
+The GHG Protocol's live Scope 2 revision is weighing additionality, proof that a purchase actually caused new clean generation, as a third eligibility test alongside deliverability and hourly matching. A decades-old hydro plant fails that test regardless of what its certificate costs today.
+
+Google, Meta, Microsoft and AWS already write 87% of US corporate clean-power contracts, per S&P Global. Whatever eligibility bar they settle on becomes the bar everyone else sizing debt against this demand has to clear too.
+
+A new solar project priced against Peru's cheap unbundled certificates looks expensive. Priced against a bundled PPA that retires the attribute with the contract, the structure a serious buyer will need if additionality holds, it looks like the scarce asset instead.
+
+Open question I don't have an answer to: does that standard survive its own drafting fight, or does industry pushback dilute it into a disclosure line nobody actually enforces.
+
+More on the mechanism:
+https://zfcpartners.com/insights/peru-rec-additionality-gap.html
+
+#EnergyForAI #Peru #CleanEnergy
+
+---
