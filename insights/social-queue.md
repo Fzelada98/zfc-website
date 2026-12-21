@@ -1184,6 +1184,8 @@ https://zfcpartners.com/insights/peru-data-center-phantom-demand.html
 
 ## 2026-12-21 - Peru's Cheap Clean Certificates Are a Trap for the Wrong Buyer
 
+<!-- PUBLISHED:make-webhook at 2026-12-21T09:45:06Z -->
+
 Peru's renewable energy certificates are trading under $12 per MWh this year. That sounds like decarbonization working. It's mostly legacy hydro output that would have run with or without a buyer, sold into a market where supply outruns demand badly enough that the price keeps falling.
 
 ENGIE alone issued I-RECs against more than 1.8 million MWh of 2025 consumption. Kallpa delivered certificates to more than twenty companies. Healthy-looking numbers, attached almost entirely to plants built long before anyone priced a data center into this grid.
