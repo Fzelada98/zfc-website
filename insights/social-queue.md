@@ -1207,6 +1207,8 @@ https://zfcpartners.com/insights/peru-rec-additionality-gap.html
 
 ## 2026-12-23 - Brazil's Full Reservoirs Are Bad News for Merchant Solar
 
+<!-- PUBLISHED:make-webhook at 2026-12-23T09:45:04Z -->
+
 Brazil's reservoirs just hit their fullest level for December since 2023. Most of the coverage reads that as good news for the grid.
 
 It isn't good news for merchant solar. Curtailment of wind and solar climbed to 18.8% of potential output in 2026, up from 16.7% the year before, per S&P Global. Full reservoirs reset the dispatch order instead of easing pressure on renewables, and solar gets curtailed first regardless of how much water sits behind the dams.
