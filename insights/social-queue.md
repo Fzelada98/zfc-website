@@ -1204,3 +1204,24 @@ https://zfcpartners.com/insights/peru-rec-additionality-gap.html
 #EnergyForAI #Peru #CleanEnergy
 
 ---
+
+## 2026-12-23 - Brazil's Full Reservoirs Are Bad News for Merchant Solar
+
+Brazil's reservoirs just hit their fullest level for December since 2023. Most of the coverage reads that as good news for the grid.
+
+It isn't good news for merchant solar. Curtailment of wind and solar climbed to 18.8% of potential output in 2026, up from 16.7% the year before, per S&P Global. Full reservoirs reset the dispatch order instead of easing pressure on renewables, and solar gets curtailed first regardless of how much water sits behind the dams.
+
+Most merchant risk models assume price and volume offset each other. Dry years spike prices and ease curtailment. Wet years do the opposite on both fronts, which is supposed to work as a hedge across a hydrological cycle. 2026 broke that pattern: Southeast-Central forward prices fell from R$217 to R$146 per MWh in two weeks in September, the same month curtailment kept climbing.
+
+Even the hydro fleet isn't the clean baseload people assume. Plants inside Brazil's MRE pool settled against roughly 81.6% of their assigned output through September, per CCEE. That allocation runs through a pooling formula across the whole fleet, set independently of what any single plant actually generates.
+
+A DSCR model that treats price risk and curtailment risk as independent draws, and books a diversification credit for the offset, just got tested by a year where both moved against the project together.
+
+What I don't know yet: has the 2027 forward curve started pricing that correlation in, or is the market still carrying it as two separate bets that happen to cancel out.
+
+Full mechanism:
+https://zfcpartners.com/insights/brazil-full-reservoirs-merchant-risk.html
+
+#Brazil #ProjectFinance #BESS
+
+---
