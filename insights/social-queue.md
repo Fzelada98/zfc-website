@@ -1230,6 +1230,8 @@ https://zfcpartners.com/insights/brazil-full-reservoirs-merchant-risk.html
 
 ## 2026-12-25 - Peru's Free-Client Rule Is Not a Credit Check
 
+<!-- PUBLISHED:make-webhook at 2026-12-25T10:00:17Z -->
+
 Any data center in Peru clears the country's free-client threshold without trying. 2,500 kW of demand and a buyer can sign its own power contract instead of taking a regulated tariff.
 
 That ease gets read as proof the market is ready for hyperscale load. A closer look says less than that. The form only checks whether a projected load crosses 2,500 kW. It says nothing about whether the applicant will still be there to draw power in three years.
