@@ -1227,3 +1227,30 @@ https://zfcpartners.com/insights/brazil-full-reservoirs-merchant-risk.html
 #Brazil #ProjectFinance #BESS
 
 ---
+
+## 2026-12-25 - Peru's Free-Client Rule Is Not a Credit Check
+
+Any data center in Peru clears the country's free-client threshold without trying. 2,500 kW of demand and a buyer can sign its own power contract instead of taking a regulated tariff.
+
+That ease gets read as proof the market is ready for hyperscale load. A closer look says less than that. The form only checks whether a projected load crosses 2,500 kW. It says nothing about whether the applicant will still be there to draw power in three years.
+
+The threshold dates to an era of mines, cement plants and fishmeal operations: running businesses with a production history a generator could check before signing a decade-long PPA.
+
+A hyperscale campus is often a newco with no operating history and a construction timeline a parent company can slow or kill without much local cost. The classification doesn't distinguish between the two.
+
+That gap would matter less if Peru's generation queue had slack to absorb a bad guess. COES's own president has put the private sector's submitted pipeline at 29,000 MW. The operator counts only 3,000 to 3,500 MW of that as genuinely under construction, per COES.
+
+A data-center load request enters that queue on the same form as a mining project that may never close financing. Nothing in the paperwork tells a generator which is which.
+
+I think the fix belongs to generators ahead of the regulator: collateral, staged capacity release, default remedies tied to the load ramp. Fair pushback, demand that too early and the deal goes to whichever market asks fewer questions first.
+
+We haven't signed a usuario libre PPA at Aurelion yet, and would rather this question gets settled before we do.
+
+Open question I don't have an answer to: how much of that 25,000-plus MW of unbuilt pipeline is data-center-adjacent versus mining or industrial speculation, and could a generator even tell the difference today?
+
+Full argument and the mechanism behind it:
+https://zfcpartners.com/insights/peru-free-client-paper-megawatts.html
+
+#EnergyForAI #Peru #ProjectFinance
+
+---
